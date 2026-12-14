@@ -713,7 +713,7 @@ function readNames(){
 $('#setup').addEventListener('submit',e=>{e.preventDefault();const n=readNames();if(n)begin(n[0],n[1],custom)});
 
 /* ---------- own link for every letter: names and photos are stored in the owner's Firebase (Firestore, REST) ---------- */
-const FB={projectId:'',apiKey:''};   // Firebase web config: project id and web API key
+const FB={projectId:'raqxat-5f2a5',apiKey:'AIzaSyASwqjIQiejTc2GZiZ56lIuslpSjN-7Prw'};   // Firebase web config: project id and web API key
 const FS=()=>`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents`;
 async function fsPost(path,id,fields){
   const r=await fetch(`${FS()}/${path}?documentId=${id}&key=${FB.apiKey}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields})});
